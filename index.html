@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a4586">
+<meta name="description" content="A guessing game with real 360° street views of Shinas, Oman.">
+<title>Shinas guesser</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a4586'/><path d='M16 28c-2-6-7-9-7-15a7 7 0 1 1 14 0c0 6-5 9-7 15z' fill='%23ffd21f'/><circle cx='16' cy='13' r='3' fill='%230a4586'/></svg>">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://server.arcgisonline.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="home">
+
+<main id="home">
+  <svg id="scene" viewBox="-420 0 1420 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#2f9fb0"/><stop offset="1" stop-color="#f9d9a8"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#3fb0b4"/><stop offset="1" stop-color="#0f6f7c"/></linearGradient></defs>
+<path d="M-420 0h1420v560H-420z" fill="url(#sky)"/><circle cx="300" cy="300" r="74" fill="#fff3d3"/>
+<path d="M-420 510l80-50 90 40 110-70 80 50 60 40 90-60 70 34 110-92 96 70 80-40 120 84 90-46 130 60 90-30 124 44v80H-420z" fill="#c9a98f" opacity=".75"/>
+<path d="M-420 548h1420v240H-420z" fill="url(#sea)"/><g stroke="#d9f3ee" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M210 580h150M250 604h90M60 640h120M880 590h90M820 640h140M270 640h60"/></g>
+<g transform="translate(150 610) scale(0.8)"><path d="M-70-14Q-20 4 72-26 60 18 34 20H-40Q-62 14-70-14z" fill="#fff"/><path d="M-66-4Q-14 12 66-14L62-4Q-10 22-62 6z" fill="#d5472a"/><path d="M-6-8v-34h30l6 28z" fill="#f3ead8"/><path d="M-60 26H50" stroke="#fff" stroke-width="3" opacity=".45"/></g><g transform="translate(890 574) scale(0.5)"><path d="M-70-14Q-20 4 72-26 60 18 34 20H-40Q-62 14-70-14z" fill="#fff"/><path d="M-66-4Q-14 12 66-14L62-4Q-10 22-62 6z" fill="#1c6b86"/><path d="M-6-8v-34h30l6 28z" fill="#f3ead8"/><path d="M-60 26H50" stroke="#fff" stroke-width="3" opacity=".45"/></g>
+<path d="M-420 700Q-160 740 0 716Q240 660 500 690T1000 670V1000H-420z" fill="#ecc88f"/><path d="M-420 830Q-160 880 0 850Q300 780 620 826T1000 800V1000H-420z" fill="#dcae72"/>
+<path d="M325 740Q341 635 327 530h6Q352 635 338 740z" fill="#7b5233"/><g transform="translate(330 530)"><path d="M0 0Q-43 -25 -77 30Q-38 -3 0 6z" fill="#174a39"/><path d="M0 0Q-39 -61 -70 6Q-35 -39 0 6z" fill="#1f5a45"/><path d="M0 0Q-13 -75 -24 -3Q-12 -53 0 6z" fill="#174a39"/><path d="M0 0Q16 -85 28 -9Q14 -63 0 6z" fill="#1f5a45"/><path d="M0 0Q33 -54 61 11Q30 -32 0 6z" fill="#174a39"/><path d="M0 0Q49 -27 90 28Q45 -5 0 6z" fill="#1f5a45"/><path d="M0 0Q41 10 75 52Q37 32 0 6z" fill="#174a39"/><path d="M0 0Q-48 13 -87 54Q-43 35 0 6z" fill="#1f5a45"/><circle cy="6" r="6" fill="#b5562a"/></g><path d="M954 760Q974 610 957 460h8Q989 610 971 760z" fill="#7b5233"/><g transform="translate(960 460)"><path d="M0 0Q-56 -33 -101 39Q-50 -4 0 8z" fill="#174a39"/><path d="M0 0Q-51 -80 -92 8Q-46 -51 0 8z" fill="#1f5a45"/><path d="M0 0Q-18 -98 -32 -4Q-16 -69 0 8z" fill="#174a39"/><path d="M0 0Q20 -111 37 -12Q18 -83 0 8z" fill="#1f5a45"/><path d="M0 0Q43 -71 79 14Q39 -42 0 8z" fill="#174a39"/><path d="M0 0Q65 -36 117 37Q58 -7 0 8z" fill="#1f5a45"/><path d="M0 0Q54 13 98 68Q49 42 0 8z" fill="#174a39"/><path d="M0 0Q-63 17 -114 71Q-56 46 0 8z" fill="#1f5a45"/><circle cy="6" r="8" fill="#b5562a"/></g>
+<g fill="#cf9a68"><rect x="430" y="600" width="470" height="140"/><path d="M430 602v-10q7-9 14 0v10z"/><path d="M456 602v-10q7-9 14 0v10z"/><path d="M482 602v-10q7-9 14 0v10z"/><path d="M508 602v-10q7-9 14 0v10z"/><path d="M534 602v-10q7-9 14 0v10z"/><path d="M560 602v-10q7-9 14 0v10z"/><path d="M586 602v-10q7-9 14 0v10z"/><path d="M612 602v-10q7-9 14 0v10z"/><path d="M638 602v-10q7-9 14 0v10z"/><path d="M664 602v-10q7-9 14 0v10z"/><path d="M690 602v-10q7-9 14 0v10z"/><path d="M716 602v-10q7-9 14 0v10z"/><path d="M742 602v-10q7-9 14 0v10z"/><path d="M768 602v-10q7-9 14 0v10z"/><path d="M794 602v-10q7-9 14 0v10z"/><path d="M820 602v-10q7-9 14 0v10z"/><path d="M846 602v-10q7-9 14 0v10z"/><path d="M872 602v-10q7-9 14 0v10z"/></g><rect x="430" y="710" width="470" height="30" fill="#b67c4e" opacity=".55"/><path d="M640 740v-74q28-42 56 0v74z" fill="#5c3823"/><path d="M646 740v-70q22-32 44 0v70z" fill="#8a5a36"/>
+<g fill="#d9a673"><path d="M360 470h150l7.5 280h-165.0z"/><rect x="360.0" y="455" width="9.4" height="17" rx="3"/><rect x="377.6" y="455" width="9.4" height="17" rx="3"/><rect x="395.3" y="455" width="9.4" height="17" rx="3"/><rect x="412.9" y="455" width="9.4" height="17" rx="3"/><rect x="430.6" y="455" width="9.4" height="17" rx="3"/><rect x="448.2" y="455" width="9.4" height="17" rx="3"/><rect x="465.9" y="455" width="9.4" height="17" rx="3"/><rect x="483.5" y="455" width="9.4" height="17" rx="3"/><rect x="501.2" y="455" width="9.4" height="17" rx="3"/></g><path d="M450.0 468h60.0l7.5 282h-75.0z" fill="#b67c4e"/><rect x="357" y="509" width="156" height="7" fill="#c08a5b"/><g fill="#6e4329"><rect x="390" y="554" width="7" height="24" rx="3"/><rect x="429" y="554" width="7" height="24" rx="3"/><rect x="468" y="554" width="7" height="24" rx="3"/></g><g fill="#d9a673"><path d="M790 500h130l6.5 250h-143.0z"/><rect x="790.0" y="485" width="8.2" height="17" rx="3"/><rect x="805.3" y="485" width="8.2" height="17" rx="3"/><rect x="820.6" y="485" width="8.2" height="17" rx="3"/><rect x="835.9" y="485" width="8.2" height="17" rx="3"/><rect x="851.2" y="485" width="8.2" height="17" rx="3"/><rect x="866.5" y="485" width="8.2" height="17" rx="3"/><rect x="881.8" y="485" width="8.2" height="17" rx="3"/><rect x="897.1" y="485" width="8.2" height="17" rx="3"/><rect x="912.4" y="485" width="8.2" height="17" rx="3"/></g><path d="M868.0 498h52.0l6.5 252h-65.0z" fill="#b67c4e"/><rect x="787" y="535" width="136" height="7" fill="#c08a5b"/><g fill="#6e4329"><rect x="816" y="575" width="7" height="24" rx="3"/><rect x="850" y="575" width="7" height="24" rx="3"/><rect x="884" y="575" width="7" height="24" rx="3"/></g>
+<path d="M340 750h610l50 34H290z" fill="#b98550" opacity=".5"/>
+<path d="M-420 884Q300 846 1000 872V936Q300 908 -420 952z" fill="#4d565c"/><path d="M-420 884Q300 846 1000 872" fill="none" stroke="#1d2327" stroke-width="11"/><path d="M-420 884Q300 846 1000 872" fill="none" stroke="#ffd21f" stroke-width="11" stroke-dasharray="26 26"/><path d="M-420 918Q300 877 1000 904" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="46 34" opacity=".85"/>
+<path d="M82 930Q110 740 87 550h12Q131 740 105 930z" fill="#7b5233"/><g transform="translate(90 550)"><path d="M0 0Q-79 -46 -143 55Q-71 -5 0 12z" fill="#174a39"/><path d="M0 0Q-72 -113 -130 11Q-64 -72 0 12z" fill="#1f5a45"/><path d="M0 0Q-25 -139 -45 -5Q-22 -98 0 12z" fill="#174a39"/><path d="M0 0Q29 -158 53 -18Q26 -117 0 12z" fill="#1f5a45"/><path d="M0 0Q62 -100 112 20Q55 -59 0 12z" fill="#174a39"/><path d="M0 0Q91 -50 166 52Q82 -10 0 12z" fill="#1f5a45"/><path d="M0 0Q76 18 139 96Q69 59 0 12z" fill="#174a39"/><path d="M0 0Q-89 24 -162 100Q-80 65 0 12z" fill="#1f5a45"/><circle cy="6" r="12" fill="#b5562a"/></g><path d="M222 960Q242 835 225 710h8Q257 835 239 960z" fill="#7b5233"/><g transform="translate(228 710)"><path d="M0 0Q-56 -33 -101 39Q-50 -4 0 8z" fill="#1c5441"/><path d="M0 0Q-51 -80 -92 8Q-46 -51 0 8z" fill="#2a6b50"/><path d="M0 0Q-18 -98 -32 -4Q-16 -69 0 8z" fill="#1c5441"/><path d="M0 0Q20 -111 37 -12Q18 -83 0 8z" fill="#2a6b50"/><path d="M0 0Q43 -71 79 14Q39 -42 0 8z" fill="#1c5441"/><path d="M0 0Q65 -36 117 37Q58 -7 0 8z" fill="#2a6b50"/><path d="M0 0Q54 13 98 68Q49 42 0 8z" fill="#1c5441"/><path d="M0 0Q-63 17 -114 71Q-56 46 0 8z" fill="#2a6b50"/><circle cy="6" r="8" fill="#b5562a"/></g><path d="M898 985Q923 820 902 655h11Q941 820 918 985z" fill="#7b5233"/><g transform="translate(905 655)"><path d="M0 0Q-69 -41 -126 48Q-62 -5 0 11z" fill="#1c5441"/><path d="M0 0Q-63 -100 -115 10Q-57 -64 0 11z" fill="#2a6b50"/><path d="M0 0Q-22 -122 -40 -4Q-20 -86 0 11z" fill="#1c5441"/><path d="M0 0Q25 -139 46 -15Q23 -103 0 11z" fill="#2a6b50"/><path d="M0 0Q54 -88 99 17Q49 -52 0 11z" fill="#1c5441"/><path d="M0 0Q81 -45 147 46Q73 -9 0 11z" fill="#2a6b50"/><path d="M0 0Q67 16 123 85Q61 52 0 11z" fill="#1c5441"/><path d="M0 0Q-78 21 -143 88Q-71 57 0 11z" fill="#2a6b50"/><circle cy="6" r="11" fill="#b5562a"/></g>
+</svg>
+  <div class="sign"><div class="face">
+    <button id="lang" class="quiet" data-t="other"></button>
+    <h1><span lang="ar" dir="rtl">خمّن شناص</span> <span lang="en" dir="ltr">Shinas guesser</span></h1>
+    <fieldset><legend data-t="choose"></legend><div id="levels"></div><p id="levelText"></p></fieldset>
+    <button id="play" class="primary" data-t="play"></button>
+    <p id="offline" class="warn" role="alert" hidden data-t="offline"></p>
+    <button id="daily"><b data-t="daily"></b><span id="dailyText"></span></button>
+    <form id="codeForm"><label for="codeIn" data-t="codeLabel"></label>
+      <div class="row"><input id="codeIn" dir="ltr" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="codeBad" required><button data-t="codeGo"></button></div>
+      <p id="codeBad" class="warn" role="alert" hidden data-t="codeBad"></p></form>
+    <section id="scores" aria-labelledby="lbTitle"><h2 id="lbTitle"></h2><p id="stats" hidden></p><ol id="board"></ol><button id="clearBoard" class="quiet" data-t="clear"></button></section>
+  </div></div>
+</main>
+
+<main id="game">
+  <div class="stats">
+    <div><small data-t="round"></small><b id="sRound"></b></div>
+    <div id="dots" aria-hidden="true"></div>
+    <div><small data-t="score"></small><b id="sScore"></b></div>
+    <div id="timeBox"><small data-t="time"></small><b id="sTime"></b></div>
+    <button id="back" data-t="start"></button><button id="quit" data-t="quit"></button>
+  </div>
+  <div id="view"><p data-t="loading"></p></div>
+  <div id="guessBox">
+    <div id="guessMap" class="maps"></div>
+    <div class="row"><button id="size"></button><button id="guess" class="primary" disabled></button></div>
+  </div>
+</main>
+
+<main id="result">
+  <div id="resultMap" class="maps"></div>
+  <div class="sheet">
+    <div class="pts"><h2 id="rPoints"></h2><div id="rBar" class="kerb"></div></div>
+    <div class="where"><b id="rAway"></b><p><span id="rText"></span> <a id="rLink" target="_blank" rel="noopener" data-t="maps"></a></p>
+      <p class="key"><span id="keyYours"><i class="k1"></i><span data-t="yours"></span></span><span><i class="k2"></i><span data-t="actual"></span></span></p></div>
+    <button id="next" class="primary"></button>
+  </div>
+</main>
+
+<main id="final">
+  <div id="finalMap" class="maps"></div>
+  <div class="side">
+    <h2 id="fTitle" tabindex="-1"></h2><p id="fTotal"></p><div id="fBar" class="kerb"></div><p id="fNote" hidden></p>
+    <p class="hint" data-t="roundsHint"></p><ol id="fRounds"></ol>
+    <p id="codeBox"><span data-t="codeText"></span> <b id="code" dir="ltr"></b></p>
+    <form id="save"><label for="name" data-t="name"></label>
+      <div class="row"><input id="name" maxlength="18" autocomplete="off" required><button data-t="save"></button></div></form>
+    <p id="saved" role="status" hidden></p>
+    <div class="row"><button id="again" class="primary" data-t="again"></button><button id="toHome" data-t="home"></button></div>
+  </div>
+</main>
+
+<dialog id="ask" aria-labelledby="askText"><form method="dialog"><p id="askText"></p><div class="row"><button id="askNo" value="no" class="primary"></button><button id="askYes" value="yes"></button></div></form></dialog>
+<p id="toast" role="status" hidden></p>
+<p id="live" class="off" aria-live="polite"></p>
+
+<script src="text.js"></script>
+<script src="map-data.js"></script>
+<script src="spots.js"></script>
+<script src="map.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
